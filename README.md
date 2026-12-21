@@ -15,8 +15,8 @@ Background: 6+ years of Python and data engineering (ex-Zalando, M.Sc. Computer 
 ## Stack & engineering approach
 
 - **Core stack:** Python, FastAPI, n8n, RAG (FAISS, BM25), Hosted AI APIs, SQL, PostgreSQL, Supabase, Docker
-- **Quality:** Fast delivery with a senior engineer reviewing every change. Every PR runs automated tests before merge.
-- **Data handling:** During development I work with mock or anonymized files, keep model training turned off on my tools, and review every change myself before it ships.
+- **Quality:** Automated tests run on every PR, and I review every change myself before it ships.
+- **Data handling:** Mock or anonymized files during development, with model training turned off across my tools.
 
 ## Contact
 
